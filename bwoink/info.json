@@ -1,6 +1,6 @@
 {
     "author" : ["Space Wizards"],
-    "install_msg" : "Hey, got a sec? Successfully installed bwoink :3",
+    "install_msg" : "Sucessfully installed Bwoink! Please make sure to load it. Use `[p]bwoink <user>` to start a conversation. More commands can be seen with the help command `[p]help bwoink`",
     "name" : "Bwoink",
     "short" : "Private two-way conversations between staff and a user's DMs.",
     "description" : "Moderators open a thread linked to a user's DMs. Everything said in the thread is relayed to the user, and their replies come back to the thread. Closing the thread ends the conversation.",
